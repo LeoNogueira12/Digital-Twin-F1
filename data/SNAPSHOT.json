@@ -1,0 +1,1106 @@
+{
+  "generated_at_utc": "2026-12-01T03:42:36.271434+00:00",
+  "primary_source": "OpenF1 (laps, stints, drivers, position, race_control)",
+  "secondary_source": "Jolpica/Ergast (pit duration e race_results para falhas)",
+  "api_notes": {
+    "openf1_base": "https://api.openf1.org/v1",
+    "jolpica_base": "https://api.jolpi.ca/ergast/f1",
+    "fastf1_status": "fallback; 401/404 observados — OpenF1 é a fonte efetiva"
+  },
+  "files": {
+    "data/processed/laps.parquet": {
+      "sha256": "b06c5a3441fb483bed05e5597f696bdeefeba4426f1313f4e474903378febc2a",
+      "rows": 24167,
+      "seasons": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "circuits": [
+        "Catalunya",
+        "Jeddah",
+        "Monza",
+        "Sakhir",
+        "Silverstone",
+        "Spielberg"
+      ]
+    }
+  },
+  "raw_cache": {
+    "n_files": 265,
+    "files": {
+      "data/raw/openf1/drivers_session_key-10014.parquet": {
+        "sha256": "2e70b798dc5d9e37199efd9dda6cfb3459551925e76f4c5f10a5b8134f9da43e",
+        "bytes": 10235
+      },
+      "data/raw/openf1/drivers_session_key-10022.parquet": {
+        "sha256": "63277d53d3336ca314b2236682e0249ed4d5d93f40bb027cc3071557f79cd973",
+        "bytes": 10235
+      },
+      "data/raw/openf1/drivers_session_key-11261.parquet": {
+        "sha256": "2be0be4b1372f3308918fa2f0a131adfb80d845f37c0565ae9d4a135611e470f",
+        "bytes": 10473
+      },
+      "data/raw/openf1/drivers_session_key-11269.parquet": {
+        "sha256": "3850b3de23d0ae923ba3d825a9c992d9ad8ad6b0a485b3772b925dfe2f944555",
+        "bytes": 10473
+      },
+      "data/raw/openf1/drivers_session_key-11307.parquet": {
+        "sha256": "dc79be4f5a0846c69e38637896a94e30dd5e87f55f5905f76cb7529c810764cc",
+        "bytes": 10473
+      },
+      "data/raw/openf1/drivers_session_key-11315.parquet": {
+        "sha256": "7465f1254dc05867c3080154bbe02ff34cd63eb5a64ba402ed6114266df22a5b",
+        "bytes": 10473
+      },
+      "data/raw/openf1/drivers_session_key-11326.parquet": {
+        "sha256": "d2f6ccc0e4cd842a49ced9106c3311277c053a3e9e0150098eca66f38f036eae",
+        "bytes": 10473
+      },
+      "data/raw/openf1/drivers_session_key-11361.parquet": {
+        "sha256": "94100bdaa64a0e9941c6fd34151e6ee485d9df277f38f96e20c41f60fe381d9c",
+        "bytes": 10433
+      },
+      "data/raw/openf1/drivers_session_key-7779.parquet": {
+        "sha256": "a0b8c1ce4a9c8ae97171845b733d5aee4c5ccff8ae0c065ad3906d5841753106",
+        "bytes": 10180
+      },
+      "data/raw/openf1/drivers_session_key-7953.parquet": {
+        "sha256": "d34528350d46682402832f5e4849b5c6c9a0b32ba185af0eea18f95083f61af0",
+        "bytes": 10180
+      },
+      "data/raw/openf1/drivers_session_key-9102.parquet": {
+        "sha256": "e772cc02e97f199b3fb88640e4faf7ea660694b2c73ebd19eced1b94ab184172",
+        "bytes": 10180
+      },
+      "data/raw/openf1/drivers_session_key-9118.parquet": {
+        "sha256": "4b62954168b6d50999a084d80aec7b966e4075dad5dc8db707e64e1f89082548",
+        "bytes": 10180
+      },
+      "data/raw/openf1/drivers_session_key-9126.parquet": {
+        "sha256": "847863ffe2d9b03985bc03df6c759d7cd0791f6077d97d879cbaab20d1503012",
+        "bytes": 10180
+      },
+      "data/raw/openf1/drivers_session_key-9157.parquet": {
+        "sha256": "37ada5a0114efb6132444c329417ad1931a98a4f870b09a945e271387b6e5339",
+        "bytes": 10144
+      },
+      "data/raw/openf1/drivers_session_key-9472.parquet": {
+        "sha256": "c7a9c0b92ec8b8d0ce5494f6492a37b68b657a7e302780cdb09c379bb1b03ec0",
+        "bytes": 10379
+      },
+      "data/raw/openf1/drivers_session_key-9480.parquet": {
+        "sha256": "1bb4f35ec0aafe75b6909d3de546f6922c47eccf50ffb3199a4dd467b127b890",
+        "bytes": 10342
+      },
+      "data/raw/openf1/drivers_session_key-9539.parquet": {
+        "sha256": "9d19ee4a7778973449b2a772f23b62557a84ff5d9102bf80f7bd27f236ba2a7b",
+        "bytes": 10379
+      },
+      "data/raw/openf1/drivers_session_key-9550.parquet": {
+        "sha256": "ed71d0875be4a29e2c8c5f7fa12d685381c6140777f8c29c61bfd6a3cd099c46",
+        "bytes": 10379
+      },
+      "data/raw/openf1/drivers_session_key-9558.parquet": {
+        "sha256": "8a2e93dc9064795b51af28dae6e823d034b8e9807fb96107eb6398c14a7357ba",
+        "bytes": 10379
+      },
+      "data/raw/openf1/drivers_session_key-9590.parquet": {
+        "sha256": "042fd0533f795c3537acd300a6974c45c7acd08dafdc4200c838b32d93eda4b6",
+        "bytes": 10344
+      },
+      "data/raw/openf1/drivers_session_key-9912.parquet": {
+        "sha256": "5e0c1ec8a536292a2cad5ae913f33283141f121378e43f2b25458a7f2c7509ed",
+        "bytes": 10204
+      },
+      "data/raw/openf1/drivers_session_key-9947.parquet": {
+        "sha256": "794aadbf767c2688edb14ec7cf0b5645f7311a599bf5c913538489df7d4e5600",
+        "bytes": 10204
+      },
+      "data/raw/openf1/drivers_session_key-9955.parquet": {
+        "sha256": "728c7e5f12877e6459d89ee2019338b5431549a6bb6afeec24162839a154781e",
+        "bytes": 10204
+      },
+      "data/raw/openf1/drivers_session_key-9971.parquet": {
+        "sha256": "d34d233c0ed6f28513196dc706e397553ebb586d39648376a42509b7d839d299",
+        "bytes": 10132
+      },
+      "data/raw/openf1/laps_session_key-10006.parquet": {
+        "sha256": "a5a141b90db44ae3a89171aa6a7f3e0e83d1d51d2c13483b3c972d079c8a9374",
+        "bytes": 51557
+      },
+      "data/raw/openf1/laps_session_key-10014.parquet": {
+        "sha256": "5f519414d1d5b5578f791ba22ce8c63953c789f0cadd6531aab8b780ae73769a",
+        "bytes": 56032
+      },
+      "data/raw/openf1/laps_session_key-10022.parquet": {
+        "sha256": "babcf9740672ddc5f7d9c43e21201de978593e7f9a4dcdad84a8a0775924e9c6",
+        "bytes": 48219
+      },
+      "data/raw/openf1/laps_session_key-10033.parquet": {
+        "sha256": "e16655fec31f78859e82033acabadf47f21ad371b15976d49892870faeccc856",
+        "bytes": 34804
+      },
+      "data/raw/openf1/laps_session_key-11261.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/laps_session_key-11269.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/laps_session_key-11307.parquet": {
+        "sha256": "eee40f44bd03602054245a44edc113b8b8806ec2208a066c620436b72d9bd192",
+        "bytes": 61475
+      },
+      "data/raw/openf1/laps_session_key-11315.parquet": {
+        "sha256": "4b8bcfda7f0109ee2ea4ca285f949d07c873a2d752f8f464490b986c06e54402",
+        "bytes": 63163
+      },
+      "data/raw/openf1/laps_session_key-11326.parquet": {
+        "sha256": "4df1e87b75f4a6b522a8cda2062ca5317e00849b039c814786821c7d14787005",
+        "bytes": 59347
+      },
+      "data/raw/openf1/laps_session_key-11361.parquet": {
+        "sha256": "bfcddf69ad1783e3909157458b6245937080e6a8ba24e33a3dc3e68a8daaef9a",
+        "bytes": 54053
+      },
+      "data/raw/openf1/laps_session_key-7779.parquet": {
+        "sha256": "27b30f606dc849f7191f6b319baa1db290a35c6deadb02980537506f186e5944",
+        "bytes": 50704
+      },
+      "data/raw/openf1/laps_session_key-7787.parquet": {
+        "sha256": "0de1da1837ee33457ffe443416f30578c348a0daab1fbaa277a23ad2a9b0b25d",
+        "bytes": 54580
+      },
+      "data/raw/openf1/laps_session_key-7953.parquet": {
+        "sha256": "19dc29931473e87fbe5680bfa45a1ecc8329f24cdeba00e91389685ee0fd194e",
+        "bytes": 54050
+      },
+      "data/raw/openf1/laps_session_key-9070.parquet": {
+        "sha256": "ec8f3c6779f65e98e127d866f2ab89372b87eb4954639ea9b8832fb0ef4bf1f8",
+        "bytes": 51370
+      },
+      "data/raw/openf1/laps_session_key-9078.parquet": {
+        "sha256": "20ba0c95e6627770241515c9085f542e2c32dc64b97ee1dc2afbe5af0347783f",
+        "bytes": 54084
+      },
+      "data/raw/openf1/laps_session_key-9086.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/laps_session_key-9094.parquet": {
+        "sha256": "177caba6115181f1e1af8100269938ff6f26753fb6cf4eed4cd0b299e5d1a2aa",
+        "bytes": 71920
+      },
+      "data/raw/openf1/laps_session_key-9102.parquet": {
+        "sha256": "5a224d849fcfc26a359285b51afceda94c73e35264037478cf79512bcb0c477f",
+        "bytes": 61898
+      },
+      "data/raw/openf1/laps_session_key-9110.parquet": {
+        "sha256": "d890d2d0e2bbf46e3067f4ec108d9a242dc8fec053b1cafc841a93ea098df977",
+        "bytes": 61704
+      },
+      "data/raw/openf1/laps_session_key-9118.parquet": {
+        "sha256": "77a94a817660a4864ea04a4d2b71d0a7c0b4afd2bb7032fd4539c999f000797b",
+        "bytes": 61896
+      },
+      "data/raw/openf1/laps_session_key-9126.parquet": {
+        "sha256": "1fb4cc3a828b6d2978bea596960b5d7c80de131917ee233011f1453bf5ae2f26",
+        "bytes": 52756
+      },
+      "data/raw/openf1/laps_session_key-9133.parquet": {
+        "sha256": "ab2d7e3a91b3e87d8f847fffc7fefeff0cb0b88dfba6d9604a46099bceca1d18",
+        "bytes": 58530
+      },
+      "data/raw/openf1/laps_session_key-9141.parquet": {
+        "sha256": "0c883042c6e4df8c4fe0e99bdc755135f1a9daf97747d2239caca95ed6343a7c",
+        "bytes": 45363
+      },
+      "data/raw/openf1/laps_session_key-9149.parquet": {
+        "sha256": "9d086c9bb218bccc4f499c079d7d13ebe0317e3205736e5a2062a94b1588d726",
+        "bytes": 70079
+      },
+      "data/raw/openf1/laps_session_key-9157.parquet": {
+        "sha256": "a45f286aed9b4ab1d1438cef80be1f7e5c67baa354927249549b71f3466eb4a8",
+        "bytes": 48396
+      },
+      "data/raw/openf1/laps_session_key-9165.parquet": {
+        "sha256": "9feee41213e374b4583dcc7d61450fe38804203a4fc17acd1c9d74c5335fbae2",
+        "bytes": 55949
+      },
+      "data/raw/openf1/laps_session_key-9173.parquet": {
+        "sha256": "200b42fa5fe0e1acf70de5509b69179fecf9902de605476f93b872566e70f8ee",
+        "bytes": 49298
+      },
+      "data/raw/openf1/laps_session_key-9181.parquet": {
+        "sha256": "30a4125824fbc17a40db19710934d55e6056d56091408beeaefca8d7e66a3513",
+        "bytes": 60247
+      },
+      "data/raw/openf1/laps_session_key-9189.parquet": {
+        "sha256": "c0d819e7e1c55a47de1fd1856dc6089f1274a6b23cbfecb62e848ce0df3a8fbd",
+        "bytes": 51759
+      },
+      "data/raw/openf1/laps_session_key-9197.parquet": {
+        "sha256": "9a13134cb8b2830a010fc8284338294b593629aa6a0a0b7f3e3cb4dfecb1c3e8",
+        "bytes": 55371
+      },
+      "data/raw/openf1/laps_session_key-9205.parquet": {
+        "sha256": "2d3f4cf2e913364397a950826cfb188d3a17caee1ca1c56d60d74ffee965c4c3",
+        "bytes": 55164
+      },
+      "data/raw/openf1/laps_session_key-9213.parquet": {
+        "sha256": "bf5813a403e2b6d7fb98251dfe1305ff4b016026434c91cad5703fdc133ac6a1",
+        "bytes": 51112
+      },
+      "data/raw/openf1/laps_session_key-9221.parquet": {
+        "sha256": "9b311d3e2642b9e6d91cfe1da524db9a6e170994595f2bf09b6d370c6ffba801",
+        "bytes": 55786
+      },
+      "data/raw/openf1/laps_session_key-9472.parquet": {
+        "sha256": "44719c2762edad2dafae2c236fffb35fab617bc798b58677516de4b4357bdf29",
+        "bytes": 55846
+      },
+      "data/raw/openf1/laps_session_key-9480.parquet": {
+        "sha256": "404f5ae4e1985b1d0341565f747147d39bdc39a9c77ccee8ee77d4de6f4a7a39",
+        "bytes": 48832
+      },
+      "data/raw/openf1/laps_session_key-9488.parquet": {
+        "sha256": "a0888e4f67d055c8e321f86bb62cdc66133e17fe5fb5eb57af08077eeffe171c",
+        "bytes": 51209
+      },
+      "data/raw/openf1/laps_session_key-9496.parquet": {
+        "sha256": "43535c288710ab5f4c06eb176b068ab6b0289240db05171ba06909105bf953da",
+        "bytes": 49181
+      },
+      "data/raw/openf1/laps_session_key-9507.parquet": {
+        "sha256": "58dae601db0f7667f81069059e2cdbfc882214841025eb5cb010b77ed519882d",
+        "bytes": 56524
+      },
+      "data/raw/openf1/laps_session_key-9515.parquet": {
+        "sha256": "d21d1d78a3cea6da2ab5dc2256e2ed04dc477535de4c9c3af7f542f68e3e659c",
+        "bytes": 56484
+      },
+      "data/raw/openf1/laps_session_key-9523.parquet": {
+        "sha256": "82dc9a5948b9df2d5519f1844bfcf306cc681c0f1c3f12470feb676e4371943a",
+        "bytes": 60957
+      },
+      "data/raw/openf1/laps_session_key-9531.parquet": {
+        "sha256": "4e09ad8b56aeaa8bca76dfb4d8e671416042f12354a248c7be5049abe871bea6",
+        "bytes": 69030
+      },
+      "data/raw/openf1/laps_session_key-9539.parquet": {
+        "sha256": "a26f87a6c2aba54de865225f7b0733f99035f3e3828ef7a20450f0ac5e273594",
+        "bytes": 61196
+      },
+      "data/raw/openf1/laps_session_key-9550.parquet": {
+        "sha256": "1483db04518d19db672d7ad665d892e10aaeea37fa2f8622c0bb6d81bfae8998",
+        "bytes": 62476
+      },
+      "data/raw/openf1/laps_session_key-9558.parquet": {
+        "sha256": "f018174428bc266d7e329d4cb3c39fb2fe53b7d69398ac20e47d05bc2c3da74b",
+        "bytes": 52074
+      },
+      "data/raw/openf1/laps_session_key-9566.parquet": {
+        "sha256": "25eb28fef6b0b6a390fab513da8787b77ef289d47971538f0adee916e944c0b2",
+        "bytes": 61833
+      },
+      "data/raw/openf1/laps_session_key-9574.parquet": {
+        "sha256": "86297890fbcfa3eb0da38d049c3f28cdb35e0b58b94adbf400f545cdef513f6c",
+        "bytes": 46074
+      },
+      "data/raw/openf1/laps_session_key-9582.parquet": {
+        "sha256": "bb1f7bbca38247c4fc3cfb4d7b181e7127792708bb02dd53d37997dcb8614c54",
+        "bytes": 64047
+      },
+      "data/raw/openf1/laps_session_key-9590.parquet": {
+        "sha256": "eb6cd0738ea8bdd4908e34ad75e8ece73afe3baf7a42a539ccd089749bf9256f",
+        "bytes": 51499
+      },
+      "data/raw/openf1/laps_session_key-9598.parquet": {
+        "sha256": "10d109431044c14246e54f1b457f5d4a327428eb77bfa7b7b8b12987b629c51f",
+        "bytes": 51223
+      },
+      "data/raw/openf1/laps_session_key-9606.parquet": {
+        "sha256": "cab433fd56ff7dd3d34dc0773cb3e12cb983bca918d88fa40b45f6364fadbb7e",
+        "bytes": 57689
+      },
+      "data/raw/openf1/laps_session_key-9617.parquet": {
+        "sha256": "c0521c772305a4a97a54642923a1e9a115a959eb692cc4ec1681e1fc23b4697d",
+        "bytes": 54228
+      },
+      "data/raw/openf1/laps_session_key-9625.parquet": {
+        "sha256": "f27c0955e967aa69ab7d07b354279b2a29fb19fd8b04bc708002b302295d181d",
+        "bytes": 59665
+      },
+      "data/raw/openf1/laps_session_key-9636.parquet": {
+        "sha256": "9584285389b805200bd43631210e65b725af2c2cd46b31d5f1cc65bc33dc1b0b",
+        "bytes": 59424
+      },
+      "data/raw/openf1/laps_session_key-9644.parquet": {
+        "sha256": "2bac2d0102e5c35bec304ec8bc20e50454b20806c9e281e26e04698cefa1b3a8",
+        "bytes": 49358
+      },
+      "data/raw/openf1/laps_session_key-9655.parquet": {
+        "sha256": "3b181151abf6a7853a22d44da0a8fa114f392ccaa2851d710a29e47b41f2bbdd",
+        "bytes": 53526
+      },
+      "data/raw/openf1/laps_session_key-9662.parquet": {
+        "sha256": "d7619a763cc850877fee83985eefa3d3a1fcadad42d20e805cb61e0ea0baf242",
+        "bytes": 51659
+      },
+      "data/raw/openf1/laps_session_key-9673.parquet": {
+        "sha256": "87624756adf3d04bdf0cab7c0d956091000c4f3fff48b68e9f4b104c730cd35c",
+        "bytes": 54249
+      },
+      "data/raw/openf1/laps_session_key-9693.parquet": {
+        "sha256": "c5d9dc92fac95e19185b6a29a739f1c1dc457f3dd937b3b6539ecd6a9fc94b64",
+        "bytes": 54015
+      },
+      "data/raw/openf1/laps_session_key-9839.parquet": {
+        "sha256": "ee09b7030e2805d887cb8d0c63624038fc4306fd4c272939c126d9677a5a2a8d",
+        "bytes": 54624
+      },
+      "data/raw/openf1/laps_session_key-9850.parquet": {
+        "sha256": "8636c0a301a1c4492614d2cecf13650904ba2748b271125ee7620503ef214d8d",
+        "bytes": 55728
+      },
+      "data/raw/openf1/laps_session_key-9858.parquet": {
+        "sha256": "94fb5ae4b346bed14af06cb8c2c3da9c9981126d32571555cafb8ab064829e7b",
+        "bytes": 47355
+      },
+      "data/raw/openf1/laps_session_key-9869.parquet": {
+        "sha256": "0974d2c570f171e8486a807e5ff258e37356778266d988a1e424060edae42bf8",
+        "bytes": 58811
+      },
+      "data/raw/openf1/laps_session_key-9877.parquet": {
+        "sha256": "53abb527c8e098931292ec32eac74660187e05f3cb3a705e57b52774a4832e52",
+        "bytes": 59734
+      },
+      "data/raw/openf1/laps_session_key-9888.parquet": {
+        "sha256": "e9f44c6e4cc5367697d0c16267e2f20313a431860f3b31a6b5cb93d6347ace3e",
+        "bytes": 52590
+      },
+      "data/raw/openf1/laps_session_key-9896.parquet": {
+        "sha256": "d06a1f472daca7b9e37e79b83e9339f4d6fe719081bbf304b65d3d08cab77eda",
+        "bytes": 59169
+      },
+      "data/raw/openf1/laps_session_key-9904.parquet": {
+        "sha256": "87e8c56126895199eecb6192a95a64f6e5701ad2f9eebad64520c4fb8ebf7113",
+        "bytes": 51355
+      },
+      "data/raw/openf1/laps_session_key-9912.parquet": {
+        "sha256": "c312ed5072f32ffd47e6ae9a0c113e2f71fce0ae8d56548a22f60670ae0c22a4",
+        "bytes": 48931
+      },
+      "data/raw/openf1/laps_session_key-9920.parquet": {
+        "sha256": "305ab073a5fbc5dde687b4b8ff134a9a4e6f378ab0fb0f4dbe844acd569ca675",
+        "bytes": 66757
+      },
+      "data/raw/openf1/laps_session_key-9928.parquet": {
+        "sha256": "65b7d3f209022c5218d23220a47e6840032596d3e5677db930bc616e39e3ae26",
+        "bytes": 62545
+      },
+      "data/raw/openf1/laps_session_key-9939.parquet": {
+        "sha256": "43b52e7e9e0af2eac1e6d35dae0715c55c70e2c0d80694410e8d7c53ca903010",
+        "bytes": 50691
+      },
+      "data/raw/openf1/laps_session_key-9947.parquet": {
+        "sha256": "f3b36a1fbaf7558dd6e6c64ab3820fb53beca47710d00c3453749243dcacb866",
+        "bytes": 50765
+      },
+      "data/raw/openf1/laps_session_key-9955.parquet": {
+        "sha256": "95f01ef7099b6492ff0689b1bde6d6579d9d59f6a21629210c9cbd6ca1bce8fb",
+        "bytes": 54164
+      },
+      "data/raw/openf1/laps_session_key-9963.parquet": {
+        "sha256": "07d25f3845e4d05795693067fe8aecd4933396d68555f6fc1d9350c8db9741c3",
+        "bytes": 63258
+      },
+      "data/raw/openf1/laps_session_key-9971.parquet": {
+        "sha256": "982da73308093a95639c904a4121ee07295aac94569ba6e8f3a18b228f0f60be",
+        "bytes": 60125
+      },
+      "data/raw/openf1/laps_session_key-9979.parquet": {
+        "sha256": "5bf392586dc047c7191094546818861db70f1f87b449ba86d814581fa1f0fa29",
+        "bytes": 68121
+      },
+      "data/raw/openf1/laps_session_key-9987.parquet": {
+        "sha256": "2bcc7feab754f7e13d48198d870d5d4d5560df8dc92e884d9a7d46cd48c081b7",
+        "bytes": 60013
+      },
+      "data/raw/openf1/laps_session_key-9998.parquet": {
+        "sha256": "28fc163b220ae1883b42907e1b711ddb6bdf0b61d86b90f6dad64afc1d5a96e2",
+        "bytes": 52234
+      },
+      "data/raw/openf1/position_session_key-10014.parquet": {
+        "sha256": "0bd47966d4a28f280d2c630a70225adc038af4fe97dcad17810253bcb94bb3f2",
+        "bytes": 10609
+      },
+      "data/raw/openf1/position_session_key-10022.parquet": {
+        "sha256": "e7959ffa324e58dd2ceb892d4a575eb158ec4550297a8f4b14ed5e6c873d8ac3",
+        "bytes": 5983
+      },
+      "data/raw/openf1/position_session_key-11261.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/position_session_key-11269.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/position_session_key-11307.parquet": {
+        "sha256": "2730caeb31f3184c771ca9c9dd2093c479206df180fbad72db6d5588e2b720ad",
+        "bytes": 7930
+      },
+      "data/raw/openf1/position_session_key-11315.parquet": {
+        "sha256": "3c7e7647fbb421b47422c6adccdeecf4d9c6db75c2c6a01853f7f66582947712",
+        "bytes": 7184
+      },
+      "data/raw/openf1/position_session_key-11326.parquet": {
+        "sha256": "c0a2af4419541d82838d25cffd0661a85d311466cc589bbf3733d6e3e92363b3",
+        "bytes": 7011
+      },
+      "data/raw/openf1/position_session_key-11361.parquet": {
+        "sha256": "3ca0711e94212f5ee857e516ad71ac09fb8916e341ff238779f136838065c87b",
+        "bytes": 8288
+      },
+      "data/raw/openf1/position_session_key-7779.parquet": {
+        "sha256": "95741a4ee31e5c51932f6e900d2dc305524ba51d6e54157193511e034547be21",
+        "bytes": 6123
+      },
+      "data/raw/openf1/position_session_key-7953.parquet": {
+        "sha256": "b8e9a6341ca017d2ade13456f64e9ccf168b6a8403485fcff3662a43773a723e",
+        "bytes": 7577
+      },
+      "data/raw/openf1/position_session_key-9102.parquet": {
+        "sha256": "1f29fc4d175d9ab3290691aa1b38595519b256247490636b11127a3d2dd7c0f1",
+        "bytes": 8541
+      },
+      "data/raw/openf1/position_session_key-9118.parquet": {
+        "sha256": "50044a55ad9587d0feb9e1d0a077b5fad8830f39d99df46ee9127cad1729fa1f",
+        "bytes": 7318
+      },
+      "data/raw/openf1/position_session_key-9126.parquet": {
+        "sha256": "cdcdf8cc3e877d61dccaaf288ee3bc788637079b78d8d4a28a421af86576cb71",
+        "bytes": 5865
+      },
+      "data/raw/openf1/position_session_key-9157.parquet": {
+        "sha256": "ed7193c02e850dbba44219a9a08422df657c50ad8d0a58acd199303b0cb206a1",
+        "bytes": 6896
+      },
+      "data/raw/openf1/position_session_key-9472.parquet": {
+        "sha256": "6b0157e3a440c660cc4d38c8fdea1bc3bea8e6138fe728e6e995b72e773e1146",
+        "bytes": 7789
+      },
+      "data/raw/openf1/position_session_key-9480.parquet": {
+        "sha256": "3d6e6282c596992f989a5ef5841d618a813133055078b18303692f82d330ebbf",
+        "bytes": 5205
+      },
+      "data/raw/openf1/position_session_key-9539.parquet": {
+        "sha256": "5b221d5821009edf0340db88f5e678713795ec6f20d13f86a32d02a16a885bc6",
+        "bytes": 9097
+      },
+      "data/raw/openf1/position_session_key-9550.parquet": {
+        "sha256": "d6b4caa99c1cbb2669a8d89719611577f59d213f0e1bf60a035e467479993293",
+        "bytes": 7816
+      },
+      "data/raw/openf1/position_session_key-9558.parquet": {
+        "sha256": "a0ab3e5d4b39a37d2d9372006e4d6eb50dd419905031963282a2d7a1c0655175",
+        "bytes": 5526
+      },
+      "data/raw/openf1/position_session_key-9590.parquet": {
+        "sha256": "99d17d0638736876abfb08ff703bcab59bdc514f9f990691fdda82a55109a461",
+        "bytes": 7149
+      },
+      "data/raw/openf1/position_session_key-9912.parquet": {
+        "sha256": "f614842fd77610ad89ce80c1833cdd0046c78e2eeb633464dcce5da115eabd9d",
+        "bytes": 6592
+      },
+      "data/raw/openf1/position_session_key-9947.parquet": {
+        "sha256": "0b0422cd890befe74ac16c2949843684a5e0c7fea0f8f1e66be8855d7350a100",
+        "bytes": 7125
+      },
+      "data/raw/openf1/position_session_key-9955.parquet": {
+        "sha256": "61a39f99c094530fd528b102524658f4abe13618b0d470746424925033d08c02",
+        "bytes": 7275
+      },
+      "data/raw/openf1/position_session_key-9971.parquet": {
+        "sha256": "5e2f6021ef1e5ecea34ffaa96eb142a33e9f4dcab0a3db55edd37824f6d5666b",
+        "bytes": 7845
+      },
+      "data/raw/openf1/race_control_session_key-10006.parquet": {
+        "sha256": "c1d18ee18c94c77230a73e1fcf2491f1a756185a8a3cc570b99b5d9b5d46a64b",
+        "bytes": 7890
+      },
+      "data/raw/openf1/race_control_session_key-10014.parquet": {
+        "sha256": "56e709662fc01eb5549fe7d4266c612906bc46e9e0a45d4f0f48570d78fa5b7f",
+        "bytes": 10326
+      },
+      "data/raw/openf1/race_control_session_key-10022.parquet": {
+        "sha256": "b36cfe14b5e1667e8ede65158b5550d4ff3eaee79d4b09bb972eefcf8f1915a8",
+        "bytes": 9279
+      },
+      "data/raw/openf1/race_control_session_key-10033.parquet": {
+        "sha256": "cac0cbf4aa1d149ba2af4202314f1d19caf57f47988bcc716eae6a1f5b71c382",
+        "bytes": 9205
+      },
+      "data/raw/openf1/race_control_session_key-11261.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/race_control_session_key-11269.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/race_control_session_key-11307.parquet": {
+        "sha256": "15b5a24e32adab59cf75bcbb378d4e7590226221a02703e920b5c376832b26e0",
+        "bytes": 11830
+      },
+      "data/raw/openf1/race_control_session_key-11315.parquet": {
+        "sha256": "cbcb7c535f456708fdba4552ec39e4a830c2564b97ec132f1bb92f310c88709b",
+        "bytes": 12593
+      },
+      "data/raw/openf1/race_control_session_key-11326.parquet": {
+        "sha256": "ac884dec1ca2743877dcbedd8aa54161986d89401f08664beab61a77e1137e3e",
+        "bytes": 12725
+      },
+      "data/raw/openf1/race_control_session_key-11361.parquet": {
+        "sha256": "59fe07e389cee0d533dcd30bc530fbc163efacd6375f16c5f0e459be89227fdd",
+        "bytes": 11052
+      },
+      "data/raw/openf1/race_control_session_key-7779.parquet": {
+        "sha256": "f0692360d0b669f28d5ef2ba59de0ef4c2ad02522e7ba8e8d21b54bde544f5fa",
+        "bytes": 9092
+      },
+      "data/raw/openf1/race_control_session_key-7787.parquet": {
+        "sha256": "50424279e340a522b3dbc3f50c20f145a4dee0e35377ad42ea38a876bf08fe81",
+        "bytes": 9743
+      },
+      "data/raw/openf1/race_control_session_key-7953.parquet": {
+        "sha256": "9cb0e1bd2476b91d91c871daf8cc6b96f5efc9f11b74ac447cc9e7b66d623adf",
+        "bytes": 9670
+      },
+      "data/raw/openf1/race_control_session_key-9070.parquet": {
+        "sha256": "10ec09c0b87b2ed98f1afffa2f93244034681192983bf697694ccea07ac2c12b",
+        "bytes": 8456
+      },
+      "data/raw/openf1/race_control_session_key-9078.parquet": {
+        "sha256": "e10b0918ce8d7592de02223883bae429487da0954f3e62af38acc80f1bcc49ac",
+        "bytes": 8424
+      },
+      "data/raw/openf1/race_control_session_key-9086.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/race_control_session_key-9094.parquet": {
+        "sha256": "2939571d1474b4baf5310f5a65cc773d3a608f16e62ddca8835fc18ad6a76fb7",
+        "bytes": 12973
+      },
+      "data/raw/openf1/race_control_session_key-9102.parquet": {
+        "sha256": "a320c6a71e2b747875e7b29a8328de8112b131e4395a1be46cf1eafac16141cc",
+        "bytes": 8700
+      },
+      "data/raw/openf1/race_control_session_key-9110.parquet": {
+        "sha256": "e55b6eef65853b27b321e07c6d6b7abd448ed53eb68c8c8e58ed446e6a0824bb",
+        "bytes": 9654
+      },
+      "data/raw/openf1/race_control_session_key-9118.parquet": {
+        "sha256": "99b9ed4a979e836fc87318fad3194122cae4f63c837dbf61820024502b12845a",
+        "bytes": 12826
+      },
+      "data/raw/openf1/race_control_session_key-9126.parquet": {
+        "sha256": "8532001ae612d72ab4cf4af3db32610ca56662503aaa2d49a4e9c0aaec289564",
+        "bytes": 8732
+      },
+      "data/raw/openf1/race_control_session_key-9133.parquet": {
+        "sha256": "1e3ece659caf79681d5d7c0a06ff89477a8f8058a4c17e82766dd26346da1da3",
+        "bytes": 9777
+      },
+      "data/raw/openf1/race_control_session_key-9141.parquet": {
+        "sha256": "a4b5d3ff516cc254feb73856f840e38505976e893b50ea1195c18996c62c18a8",
+        "bytes": 8744
+      },
+      "data/raw/openf1/race_control_session_key-9149.parquet": {
+        "sha256": "3e17052093622f6fb06540f7258660504d8b9f75fbabd82bc6e0fd5cfbb43ceb",
+        "bytes": 9558
+      },
+      "data/raw/openf1/race_control_session_key-9157.parquet": {
+        "sha256": "19de45d28348deead2ee6d052787afb1f71dd1a7f698c42bb88caa602f6a7d08",
+        "bytes": 8605
+      },
+      "data/raw/openf1/race_control_session_key-9165.parquet": {
+        "sha256": "fae9fb8e5b916b21fbbb5297530873b1037875210523bfdbc8e368085ac892ba",
+        "bytes": 9422
+      },
+      "data/raw/openf1/race_control_session_key-9173.parquet": {
+        "sha256": "37093d98c543ef29e187de05bb587f15d8cc9487611f6891a83e78be5307c2a8",
+        "bytes": 9410
+      },
+      "data/raw/openf1/race_control_session_key-9181.parquet": {
+        "sha256": "5c59ca9177a18e93bef36acd3da817817f1655997b4aa3bd4051739c211c1dda",
+        "bytes": 9473
+      },
+      "data/raw/openf1/race_control_session_key-9189.parquet": {
+        "sha256": "400303a1be7c443fc3eea13aafeb08ad7d7be0611867c0cf7ad8285aac602752",
+        "bytes": 9068
+      },
+      "data/raw/openf1/race_control_session_key-9197.parquet": {
+        "sha256": "482562412e099bac14751bfef338688ad53f8e211e3436339091efa4c062c0d5",
+        "bytes": 9627
+      },
+      "data/raw/openf1/race_control_session_key-9205.parquet": {
+        "sha256": "fdead4bd14a9b1795c351720153d608bae43113c26751a63eaa25a03a877a95d",
+        "bytes": 8632
+      },
+      "data/raw/openf1/race_control_session_key-9213.parquet": {
+        "sha256": "3f41210378992fe557376508d04aa76ceed55b4e49d46e0849c0d381b649fa81",
+        "bytes": 9744
+      },
+      "data/raw/openf1/race_control_session_key-9221.parquet": {
+        "sha256": "7f5099e726e972d20d72b59484f4156e0956128cc3984a71cce7851cd9320bf8",
+        "bytes": 11258
+      },
+      "data/raw/openf1/race_control_session_key-9472.parquet": {
+        "sha256": "a49ce8899a0da792fbc42aae4df9a540491848a1ddb54e5d32347d2aa519c7e8",
+        "bytes": 9446
+      },
+      "data/raw/openf1/race_control_session_key-9480.parquet": {
+        "sha256": "62769802c91bd4ebfa64d8544167fe2f4312a7a7fa07269d96dcf32f41d9f201",
+        "bytes": 9493
+      },
+      "data/raw/openf1/race_control_session_key-9488.parquet": {
+        "sha256": "1239cadb1b89ab4a678edeaf024999efb1c0b93d99f98007789620b208107a64",
+        "bytes": 9340
+      },
+      "data/raw/openf1/race_control_session_key-9496.parquet": {
+        "sha256": "7f96356cd14561177e8e008366fa8e6195a30fb5332fd7fe9338890ffdff0855",
+        "bytes": 9425
+      },
+      "data/raw/openf1/race_control_session_key-9507.parquet": {
+        "sha256": "8a28592149d5ba691562d9c4db8fd1486395d252acf2cdef97ec4f1c609b2626",
+        "bytes": 9769
+      },
+      "data/raw/openf1/race_control_session_key-9515.parquet": {
+        "sha256": "eaae391903e28dade34381a214d5affb90873890882f27d1be5da0334bda9704",
+        "bytes": 9919
+      },
+      "data/raw/openf1/race_control_session_key-9523.parquet": {
+        "sha256": "fb28bacbdbc246847c658d6ea21caf659adf39976f9b9f42749ff41cd05ae4b3",
+        "bytes": 10122
+      },
+      "data/raw/openf1/race_control_session_key-9531.parquet": {
+        "sha256": "e529162a2035e8a536fda3c8360bc18245afbf95184f3c9bd8eca92669a57218",
+        "bytes": 11008
+      },
+      "data/raw/openf1/race_control_session_key-9539.parquet": {
+        "sha256": "02e4cbfeccbd7e0cae41add8e4aca23144945e9c03fdc2003d9044b65fbfc436",
+        "bytes": 10198
+      },
+      "data/raw/openf1/race_control_session_key-9550.parquet": {
+        "sha256": "a8665a932e1eb77f906992c04791e9576c783f1fda9a278d42c102345aa1bfc2",
+        "bytes": 10779
+      },
+      "data/raw/openf1/race_control_session_key-9558.parquet": {
+        "sha256": "8b2306f2dd93aa607301608931f29a4f43042dc243abd8db07e63f2e16ed0f0f",
+        "bytes": 9591
+      },
+      "data/raw/openf1/race_control_session_key-9566.parquet": {
+        "sha256": "22ab5da1e7d2e1d704c4ff15617b8c975f51af3c4ed1b68f8a3f4fec072bfb19",
+        "bytes": 9218
+      },
+      "data/raw/openf1/race_control_session_key-9574.parquet": {
+        "sha256": "5ab73c90a053660d21b282288e81f3fb05e280abc141d68c450e8ae291216041",
+        "bytes": 7848
+      },
+      "data/raw/openf1/race_control_session_key-9582.parquet": {
+        "sha256": "6eb42b7a6713535d444bd83b3bc22b516ddb295c3de6b2d15d4486477607ea22",
+        "bytes": 9419
+      },
+      "data/raw/openf1/race_control_session_key-9590.parquet": {
+        "sha256": "4480b5a3917b178a17446d77a2d3002cecfe132d8606b35fb6a53d44e6b5d7d3",
+        "bytes": 8877
+      },
+      "data/raw/openf1/race_control_session_key-9598.parquet": {
+        "sha256": "f6c7774541b5f8ebdb0485f00925e00c1798750a26effbe985b17edaecaf615d",
+        "bytes": 9132
+      },
+      "data/raw/openf1/race_control_session_key-9606.parquet": {
+        "sha256": "b8a0de5fd37473b3fb4913933f6b611dec32c9d84a7feb752497ea3dc73da7f6",
+        "bytes": 9099
+      },
+      "data/raw/openf1/race_control_session_key-9617.parquet": {
+        "sha256": "7cdc7b36139144dd94a57f50b49223ab03fb97ec31219598128735cd46f9e569",
+        "bytes": 10784
+      },
+      "data/raw/openf1/race_control_session_key-9625.parquet": {
+        "sha256": "6c1dd9247aebc2f0b45b660cc541132b4b4ba53402a68c00cd2e5d6ea3d70be7",
+        "bytes": 10262
+      },
+      "data/raw/openf1/race_control_session_key-9636.parquet": {
+        "sha256": "ccc0344e216309a6d9522a1fa8ba4f1a06ea81a89cecf4ba4fa6ef2a96aec4de",
+        "bytes": 10368
+      },
+      "data/raw/openf1/race_control_session_key-9644.parquet": {
+        "sha256": "59732f72b03c2907cedd70eddc6bc57eb4729e11c0b9d94f6d2527a19d90de55",
+        "bytes": 8490
+      },
+      "data/raw/openf1/race_control_session_key-9655.parquet": {
+        "sha256": "f772b085d9c3e81c408dc3a1198dccfe328b2f37856fcb27492be5db0d432072",
+        "bytes": 10468
+      },
+      "data/raw/openf1/race_control_session_key-9662.parquet": {
+        "sha256": "491ca63f5ab162ef9058ceff381bc8fce1c71be66b052f06e849719fc7a148ac",
+        "bytes": 10752
+      },
+      "data/raw/openf1/race_control_session_key-9673.parquet": {
+        "sha256": "95e8dc8dbf9a708bf0dbf0a47fc3dfdac86b9f9374713799dc54e39fb5242fe1",
+        "bytes": 8765
+      },
+      "data/raw/openf1/race_control_session_key-9693.parquet": {
+        "sha256": "0af00dfb2128af378a53be3eb002f4c6530ea718a94307bccbdd496fc75301f5",
+        "bytes": 9869
+      },
+      "data/raw/openf1/race_control_session_key-9839.parquet": {
+        "sha256": "3232c257fc514a8f3adab400386b25d23221545c7910420247a55b79dcc2267c",
+        "bytes": 10706
+      },
+      "data/raw/openf1/race_control_session_key-9850.parquet": {
+        "sha256": "df75c305135589251be9fe3cd8f87ffc4a6d61fc3f9e7fe09cd2bcd768f7bd1e",
+        "bytes": 9936
+      },
+      "data/raw/openf1/race_control_session_key-9858.parquet": {
+        "sha256": "a8b789707e21958012e9169cf3e52ba62473d4ff210a65e25078bcd98e3452a7",
+        "bytes": 8767
+      },
+      "data/raw/openf1/race_control_session_key-9869.parquet": {
+        "sha256": "471927d3a648372e144541880e4f99b2ec10d43f0c8322c09784792aeae92694",
+        "bytes": 8752
+      },
+      "data/raw/openf1/race_control_session_key-9877.parquet": {
+        "sha256": "dd68162138a740d6b3978dfc1776b76b8a769f5516d631e7d4745d8c007e05cf",
+        "bytes": 9522
+      },
+      "data/raw/openf1/race_control_session_key-9888.parquet": {
+        "sha256": "ce4da17d516206d029e25d7a88c2597a8697354078933653ab69eeba5e7fb08f",
+        "bytes": 9764
+      },
+      "data/raw/openf1/race_control_session_key-9896.parquet": {
+        "sha256": "522b65d19930af07f557ece7b473c0011e9c397a0169443e46c5fa380b06b9f3",
+        "bytes": 10439
+      },
+      "data/raw/openf1/race_control_session_key-9904.parquet": {
+        "sha256": "c3f6991bc941d439dece2e739cc3a1e4e69c6b5d0af89f7d908640d6e5653b1f",
+        "bytes": 8782
+      },
+      "data/raw/openf1/race_control_session_key-9912.parquet": {
+        "sha256": "ac29accc2bb5275399e079d864ff8e9ed9c1f109e9a6a0fda4627e1003147b3f",
+        "bytes": 9675
+      },
+      "data/raw/openf1/race_control_session_key-9920.parquet": {
+        "sha256": "9becfd591d37b9c45dcae3d09ccc5a2599a7f0e968eabb6090828028aa78ec42",
+        "bytes": 9945
+      },
+      "data/raw/openf1/race_control_session_key-9928.parquet": {
+        "sha256": "b4cbb29693efc4c53072f48563138af3f0931eb1eea817814959d1fe715d9682",
+        "bytes": 9899
+      },
+      "data/raw/openf1/race_control_session_key-9939.parquet": {
+        "sha256": "7ab1a532afa50e03eb2f728e6def5811278f7c21b3adf3c3f4468be89e0f2b56",
+        "bytes": 9440
+      },
+      "data/raw/openf1/race_control_session_key-9947.parquet": {
+        "sha256": "bd7d959efad77b3d32db14c847c9faee8bef5c662479a3261a48ed0a6e2a70ae",
+        "bytes": 10342
+      },
+      "data/raw/openf1/race_control_session_key-9955.parquet": {
+        "sha256": "d1fc04b25762041b62411d76d4089aaf08de7eed8852bb8418d3cb73b2875c5b",
+        "bytes": 10245
+      },
+      "data/raw/openf1/race_control_session_key-9963.parquet": {
+        "sha256": "8e762306643e3a6fbf44ac5f15fb12692e17152088d2f882f5b1de789f82f59f",
+        "bytes": 10031
+      },
+      "data/raw/openf1/race_control_session_key-9971.parquet": {
+        "sha256": "dd75c04ac47ddb6b604ff95d430c72d2078ac7a6fa24f0554e8e24892bd65f0e",
+        "bytes": 10118
+      },
+      "data/raw/openf1/race_control_session_key-9979.parquet": {
+        "sha256": "471bab2c4392abef0ccb4a6e7e10662e19ea53ea8e824108fe6bfa4fa3fa168e",
+        "bytes": 11927
+      },
+      "data/raw/openf1/race_control_session_key-9987.parquet": {
+        "sha256": "9a26e5b91a12342ed93949928def1631031c62e30edf7d903c7fc59d78f470cd",
+        "bytes": 8531
+      },
+      "data/raw/openf1/race_control_session_key-9998.parquet": {
+        "sha256": "253a446a091948adec026ea6e7814cbe12834b0ff3be5805d07b11b0f7b64e6f",
+        "bytes": 8717
+      },
+      "data/raw/openf1/sessions_year-2022.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/sessions_year-2023.parquet": {
+        "sha256": "6f4efb7c389d3766e5d5f44954c0e741b5ab2eff61a510af758b33e3b03749e6",
+        "bytes": 13684
+      },
+      "data/raw/openf1/sessions_year-2024.parquet": {
+        "sha256": "fc101135cb04988334eb850da792e5e6378d1113aaf0c33406bbef6a51e6676f",
+        "bytes": 13893
+      },
+      "data/raw/openf1/sessions_year-2025.parquet": {
+        "sha256": "5af634a62bf9ec86cee83bef074a680224a96e8269d979d9ce6116cba4ace41d",
+        "bytes": 13877
+      },
+      "data/raw/openf1/sessions_year-2026.parquet": {
+        "sha256": "067d21281a6860e07cce53a32abaa589d508a3bbb0d3dfd7adf5b9b359193cda",
+        "bytes": 14196
+      },
+      "data/raw/openf1/stints_session_key-10014.parquet": {
+        "sha256": "79a116cba45ce7483d5a7f5f65d54a96c9a1df8d553e5205fa8db0ad911be7cc",
+        "bytes": 5710
+      },
+      "data/raw/openf1/stints_session_key-10022.parquet": {
+        "sha256": "efaa5b4200114381180781ba8fe30c1cd76f3c52671488405551316a81294cdb",
+        "bytes": 5609
+      },
+      "data/raw/openf1/stints_session_key-11261.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/stints_session_key-11269.parquet": {
+        "sha256": "8501debf02ed76d59f1fc8ea542da2967ee91b7a049fbda02328b8a2d8fc747f",
+        "bytes": 636
+      },
+      "data/raw/openf1/stints_session_key-11307.parquet": {
+        "sha256": "1290940fbd256fed9e18ae0322a1cf1bcf5ac9f0997e948f7e051c120a67ea66",
+        "bytes": 5919
+      },
+      "data/raw/openf1/stints_session_key-11315.parquet": {
+        "sha256": "b1342ddda3e5a58f452035db5bd0c9f586eadbbe0709cb4384adbb203afc9dc3",
+        "bytes": 5807
+      },
+      "data/raw/openf1/stints_session_key-11326.parquet": {
+        "sha256": "9011c989b671517b5a25bb20b4c5094c6fee75e7b5b78b3c6f5cbeba6a052713",
+        "bytes": 5906
+      },
+      "data/raw/openf1/stints_session_key-11361.parquet": {
+        "sha256": "b857bb826281ded38f1b05142ba4a0106f792ea35d46bd965ecc08b0cca4ff02",
+        "bytes": 5590
+      },
+      "data/raw/openf1/stints_session_key-7779.parquet": {
+        "sha256": "1593d5fef21c7a7be0e4180c0dfd6ed18159c5dc11b22fb0ab2765229f29572c",
+        "bytes": 5644
+      },
+      "data/raw/openf1/stints_session_key-7953.parquet": {
+        "sha256": "dd47657db86f40a8d673678e4e642215474faf59681c73c831c5dc5e4e9a1937",
+        "bytes": 5877
+      },
+      "data/raw/openf1/stints_session_key-9102.parquet": {
+        "sha256": "1f4617c212efdf23ff57d3d2cb86ad0436ab5078b4bc42759e4a60dd04f51f2b",
+        "bytes": 5834
+      },
+      "data/raw/openf1/stints_session_key-9118.parquet": {
+        "sha256": "1f2d2a1dc96094544c14e00147c369c67864885e49952770ad70adbc4b1a411c",
+        "bytes": 5931
+      },
+      "data/raw/openf1/stints_session_key-9126.parquet": {
+        "sha256": "773f256ed5089f48e3fad5e08414a6b03ac4c9030996e062611eca40983f181e",
+        "bytes": 5651
+      },
+      "data/raw/openf1/stints_session_key-9157.parquet": {
+        "sha256": "79a44d8f2b512d34d5bf1566933220a6c5e4319b622b471eb56a476365ca888c",
+        "bytes": 5694
+      },
+      "data/raw/openf1/stints_session_key-9472.parquet": {
+        "sha256": "fa4e5855ae120d4bcc4ccf2d262ba8520404b3df5566784624d2201c674998eb",
+        "bytes": 5762
+      },
+      "data/raw/openf1/stints_session_key-9480.parquet": {
+        "sha256": "75f9e6df9374f2a4a5414b7c83d01779e917259fd703b7d1b712670b117ddc91",
+        "bytes": 5575
+      },
+      "data/raw/openf1/stints_session_key-9539.parquet": {
+        "sha256": "aaa7918a2669ff0532d6b0719ce4d1faae1ac134f9cd3e1dedf2c7bab83d2783",
+        "bytes": 5854
+      },
+      "data/raw/openf1/stints_session_key-9550.parquet": {
+        "sha256": "9bdbb2e9363c861311ba1dce00c4f79e5ad4f6d9bdb7c359468c496073188abb",
+        "bytes": 5900
+      },
+      "data/raw/openf1/stints_session_key-9558.parquet": {
+        "sha256": "15a6c3f0744674e67af28c2dbba330a7e512eafe49a97d3dbd343efadf2fe3bc",
+        "bytes": 5753
+      },
+      "data/raw/openf1/stints_session_key-9590.parquet": {
+        "sha256": "ce0466eb5dbd63c3ec1288cfd0968f4e9da6c6670d71c6eabab0c255a13eab56",
+        "bytes": 5746
+      },
+      "data/raw/openf1/stints_session_key-9912.parquet": {
+        "sha256": "81c66085ef5661b7f9126a57e4795b6e54adcd6a105e7312bcda38ab03b975d2",
+        "bytes": 5670
+      },
+      "data/raw/openf1/stints_session_key-9947.parquet": {
+        "sha256": "4eb85a16ce3fa0ecb13c6ec05c5b43619be3c2fc2a09aa3874f98f9c1250bb25",
+        "bytes": 5711
+      },
+      "data/raw/openf1/stints_session_key-9955.parquet": {
+        "sha256": "e5d6593f7a83831a045a15b73a4230036b8dfb6e34360e0a116e96b8576a693f",
+        "bytes": 5774
+      },
+      "data/raw/openf1/stints_session_key-9971.parquet": {
+        "sha256": "b16eb7ffbd4d811cedcc438675f7981a56dd57e48a4bccd68af377ea9e0494f0",
+        "bytes": 5982
+      },
+      "data/raw/jolpica/2023_.json": {
+        "sha256": "aeb519d919f3f2f2abb71081d8a8909c75fb01ce90be9d64985813014dd0dc20",
+        "bytes": 14785
+      },
+      "data/raw/jolpica/2023_10_pitstops_limit-100_offset-0.json": {
+        "sha256": "19e77dd3ac5090b438223004d5c55b0ce2a6a1593a9c5e24fd5a7a96a6417ed8",
+        "bytes": 2861
+      },
+      "data/raw/jolpica/2023_14_pitstops_limit-100_offset-0.json": {
+        "sha256": "bf2c3e35a48a2ab6078e32b7ecd46faaed14820e8c1ab75d6fcc133321695ff9",
+        "bytes": 2958
+      },
+      "data/raw/jolpica/2023_1_pitstops_limit-100_offset-0.json": {
+        "sha256": "401a7d8a0cefc0e17e17632add1429a5358caf8a03aff0966f6518de1364b6c2",
+        "bytes": 5299
+      },
+      "data/raw/jolpica/2023_2_pitstops_limit-100_offset-0.json": {
+        "sha256": "c73914c689c8c1bfb523db3c6d75a74b81117d664a70ba0c54073bcb7dbb8ce9",
+        "bytes": 2875
+      },
+      "data/raw/jolpica/2023_7_pitstops_limit-100_offset-0.json": {
+        "sha256": "33eaf02bca9c10fd84c64e7c8e4f421ad65a710ea9be42e0869c7e421dbbeac1",
+        "bytes": 4659
+      },
+      "data/raw/jolpica/2023_9_pitstops_limit-100_offset-0.json": {
+        "sha256": "c68ab9721f2ee4e2a0684786fced80a53cab69273e318e7801c73f61ec082eeb",
+        "bytes": 6473
+      },
+      "data/raw/jolpica/2023_results_limit-100_offset-0.json": {
+        "sha256": "56b0a7f7915958c965e32f30224d33f1d051df324168b808e5db6ab45a79cd3c",
+        "bytes": 69959
+      },
+      "data/raw/jolpica/2023_results_limit-100_offset-100.json": {
+        "sha256": "4a61c47369ca3a46ba92fdc8ddc78687c080da7ee4b5d4d7cb037f6db33c4068",
+        "bytes": 70239
+      },
+      "data/raw/jolpica/2023_results_limit-100_offset-200.json": {
+        "sha256": "4576f5dea7dc9555048e74197d2258bbc9a673179404856418468cb93e9d4997",
+        "bytes": 69207
+      },
+      "data/raw/jolpica/2023_results_limit-100_offset-300.json": {
+        "sha256": "b91cc0f0be9563027b02511580193c3a7d2dbf17ffe66ec6c671a1a680707643",
+        "bytes": 68736
+      },
+      "data/raw/jolpica/2023_results_limit-100_offset-400.json": {
+        "sha256": "af5c7bd408158ec72ebb1954d0a43001075c2047d733719a38e76020ed258cab",
+        "bytes": 28315
+      },
+      "data/raw/jolpica/2024_.json": {
+        "sha256": "4558df70736a5e2e3469f9bb767632c155a9fd03b2854aa1797c3f4a4b1f6a69",
+        "bytes": 16136
+      },
+      "data/raw/jolpica/2024_10_pitstops_limit-100_offset-0.json": {
+        "sha256": "813c9a2acc2af0311fe8417437e5cc7ab4811f5046e96e7a7296390af17d98c8",
+        "bytes": 4562
+      },
+      "data/raw/jolpica/2024_11_pitstops_limit-100_offset-0.json": {
+        "sha256": "5dbbedc0d52cd14e8868a9ff56664f778fd53e0b029b1c8d38cfa477776f6ea4",
+        "bytes": 4826
+      },
+      "data/raw/jolpica/2024_12_pitstops_limit-100_offset-0.json": {
+        "sha256": "5c433197f37a1a216e3c519b83270582762458b2243b65d0c8c6458991705eab",
+        "bytes": 4807
+      },
+      "data/raw/jolpica/2024_16_pitstops_limit-100_offset-0.json": {
+        "sha256": "49d82dd387b3eadadc1c406aab4cc71113d0ea5c636d8fa7ca68e16e334dc80b",
+        "bytes": 3424
+      },
+      "data/raw/jolpica/2024_1_pitstops_limit-100_offset-0.json": {
+        "sha256": "65fbcbc1e00f21c103a0e94db48a7615b3e80d8900b21913edddd6f106fa7658",
+        "bytes": 4654
+      },
+      "data/raw/jolpica/2024_2_pitstops_limit-100_offset-0.json": {
+        "sha256": "acfaca0ffbda83528ff43c560f6e96a45ffe3fb50c72cc5184caf15bdd771084",
+        "bytes": 2413
+      },
+      "data/raw/jolpica/2024_results_limit-100_offset-0.json": {
+        "sha256": "73bb9acdc3291f648702178163483480934b94142185ef319a09c0a1a1fc5ea8",
+        "bytes": 69266
+      },
+      "data/raw/jolpica/2024_results_limit-100_offset-100.json": {
+        "sha256": "ef923987b8e1f124e41662d7de76ded98dbcc3031ea0f51cb0c85ab5cc8579d9",
+        "bytes": 68869
+      },
+      "data/raw/jolpica/2024_results_limit-100_offset-200.json": {
+        "sha256": "2d549fc61949d7c42f39ca08c483d087d09801dcb72b01218e6d2e0c7ec96a9e",
+        "bytes": 70395
+      },
+      "data/raw/jolpica/2024_results_limit-100_offset-300.json": {
+        "sha256": "69a8ffba7ba95311836d1836f81ec32cae3e54e80bdfddeed36b3cbe4a54e656",
+        "bytes": 70120
+      },
+      "data/raw/jolpica/2024_results_limit-100_offset-400.json": {
+        "sha256": "d8aa37643590f2f4be812ae89c1ff49adf7bb0af267dbcaf62e572fe86a8e949",
+        "bytes": 54181
+      },
+      "data/raw/jolpica/2025_results_limit-100_offset-0.json": {
+        "sha256": "27a11a540ffd71104b767b88efacc2dee62c38aff41b668a3655fd90d710f09a",
+        "bytes": 63699
+      },
+      "data/raw/jolpica/2025_results_limit-100_offset-100.json": {
+        "sha256": "2aaa225a5c156f86d0559320dd59d843627a12329b80cc8f15bd2cb915f5fa88",
+        "bytes": 64700
+      },
+      "data/raw/jolpica/2025_results_limit-100_offset-200.json": {
+        "sha256": "c0f3938733a35442b07aa234565d0cef58291670fcef3ea9a6826e1ed8a6caa9",
+        "bytes": 64471
+      },
+      "data/raw/jolpica/2025_results_limit-100_offset-300.json": {
+        "sha256": "4404bf856d7e51b87c341d8d8688ba87edea6abb8abfa6f2d00f1d0d27de1337",
+        "bytes": 65029
+      },
+      "data/raw/jolpica/2025_results_limit-100_offset-400.json": {
+        "sha256": "e46ad98e4a30803db7afb015f659728e899a74ef35e124a67fa69a86d56a2fb1",
+        "bytes": 50649
+      },
+      "data/raw/jolpica/2026_results_limit-100_offset-0.json": {
+        "sha256": "3127e28d2236847030dc107dd889c142b5b5055f2486dbf673da1f0ca7dc56eb",
+        "bytes": 63809
+      },
+      "data/raw/jolpica/2026_results_limit-100_offset-100.json": {
+        "sha256": "9791cb4e394d83bd0f291f5e32ef8a6e3a1f650dc0697ee22775d3d224461332",
+        "bytes": 64242
+      },
+      "data/raw/jolpica/2026_results_limit-100_offset-200.json": {
+        "sha256": "ad0a3eebab58cc0c083c1d4a93efdf0a7083970df08c5a49cfbf310815045756",
+        "bytes": 64112
+      },
+      "data/raw/jolpica/2026_results_limit-100_offset-300.json": {
+        "sha256": "7d9d0670b975f38f153b39dcff0a2eee3ea9e44c67cfd85309c497c21c887f1a",
+        "bytes": 64823
+      },
+      "data/raw/jolpica/2026_results_limit-100_offset-400.json": {
+        "sha256": "69a223de5dca25b1782a07b86998b213f287113463542444c3999cbe6b803122",
+        "bytes": 54058
+      }
+    }
+  },
+  "clean_laps_report": {
+    "total": 24167,
+    "missing_time_or_life": 0,
+    "deleted": 0,
+    "not_accurate": 0,
+    "non_green_track": 1294,
+    "pit_in": 823,
+    "pit_out": 824,
+    "lap_1": 431,
+    "outlier_107pct": 5120
+  }
+}

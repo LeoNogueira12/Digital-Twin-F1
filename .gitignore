@@ -1,0 +1,9 @@
+# virtualenv / cache de dados
+.venv/
+data/raw/
+data/processed/
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
